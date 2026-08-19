@@ -1,0 +1,9 @@
+{
+  "name": "mikrotik-hotspot-register",
+  "version": "1.0.0",
+  "description": "Self-registration form for MikroTik hotspot users, deployable on Vercel",
+  "main": "index.js",
+  "dependencies": {
+    "routeros-client": "^1.1.9"
+  }
+}
